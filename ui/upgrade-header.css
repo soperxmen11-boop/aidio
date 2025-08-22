@@ -49,12 +49,3 @@ main, .page, .viewport, #game, #app{ margin-top: var(--hdr-h); }
 }
 #settingsPage label{ min-width:80px; font-weight:600; }
 #settingsPage input[type="range"]{ flex:1 1 auto; height: 32px; }
-
-
-/* KIDS PRO UPGRADE: remove topbar separators and style settings audio */
-.topbar .sep, .topbar .bullet, .topbar .dot, .topbar .divider { display:none !important; }
-.topbar .hud-chip::before{ content:none !important; }
-
-#settingsPage .row{ display:flex; align-items:center; gap:12px; margin:8px 0; }
-#settingsPage label{ font-weight:600; }
-#settingsPage input[type="range"]{ flex:1 1 auto; height: 32px; }
